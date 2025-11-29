@@ -1,0 +1,17 @@
+{
+  "name": "@sample/graphql-api",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "dependencies": {
+    "@sample/common": "workspace:*",
+    "@sample/database": "workspace:*",
+    "@sample/auth": "workspace:*",
+    "@sample/monitoring": "workspace:*",
+    "@apollo/server": "^4.11.0",
+    "graphql": "^16.9.0",
+    "@graphql-tools/schema": "^10.0.0",
+    "dataloader": "^2.2.0",
+    "winston": "^3.17.0"
+  }
+}

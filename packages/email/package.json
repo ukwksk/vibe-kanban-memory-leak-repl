@@ -1,0 +1,11 @@
+{
+  "name": "@sample/email",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "dependencies": {
+    "@sample/common": "workspace:*",
+    "@sample/aws-integration": "workspace:*",
+    "nodemailer": "^6.10.0"
+  }
+}

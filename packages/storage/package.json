@@ -1,0 +1,18 @@
+{
+  "name": "@sample/storage",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "dependencies": {
+    "@sample/common": "workspace:*",
+    "@sample/aws-integration": "workspace:*",
+    "@sample/monitoring": "workspace:*",
+    "sharp": "^0.33.0",
+    "multer": "^1.4.5-lts.1",
+    "mime-types": "^2.1.35",
+    "winston": "^3.17.0",
+    "dotenv": "^16.4.0",
+    "axios": "^1.7.0",
+    "ioredis": "^5.4.0"
+  }
+}

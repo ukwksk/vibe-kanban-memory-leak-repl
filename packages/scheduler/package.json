@@ -1,0 +1,16 @@
+{
+  "name": "@sample/scheduler",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "dependencies": {
+    "@sample/common": "workspace:*",
+    "@sample/database": "workspace:*",
+    "@sample/monitoring": "workspace:*",
+    "node-cron": "^3.0.0",
+    "agenda": "^5.0.0",
+    "bree": "^9.2.0",
+    "winston": "^3.17.0",
+    "ioredis": "^5.4.0"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "@sample/database",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "dependencies": {
+    "@sample/common": "workspace:*",
+    "prisma": "^6.4.0",
+    "@prisma/client": "^6.4.0",
+    "pg": "^8.13.0"
+  }
+}

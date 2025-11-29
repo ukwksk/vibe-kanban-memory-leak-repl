@@ -1,0 +1,17 @@
+{
+  "name": "@sample/worker-payment",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "dependencies": {
+    "@sample/common": "workspace:*",
+    "@sample/database": "workspace:*",
+    "@sample/queue": "workspace:*",
+    "@sample/monitoring": "workspace:*",
+    "stripe": "^17.0.0",
+    "winston": "^3.17.0",
+    "dotenv": "^16.4.0",
+    "axios": "^1.7.0",
+    "ioredis": "^5.4.0"
+  }
+}

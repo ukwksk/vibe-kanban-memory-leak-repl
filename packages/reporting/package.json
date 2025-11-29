@@ -1,0 +1,19 @@
+{
+  "name": "@sample/reporting",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "dependencies": {
+    "@sample/common": "workspace:*",
+    "@sample/database": "workspace:*",
+    "@sample/analytics": "workspace:*",
+    "@sample/monitoring": "workspace:*",
+    "pdfkit": "^0.15.0",
+    "exceljs": "^4.4.0",
+    "puppeteer": "^23.0.0",
+    "winston": "^3.17.0",
+    "dotenv": "^16.4.0",
+    "axios": "^1.7.0",
+    "ioredis": "^5.4.0"
+  }
+}

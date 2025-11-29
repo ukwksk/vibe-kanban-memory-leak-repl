@@ -1,0 +1,15 @@
+{
+  "name": "@sample/pdf-service",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "dependencies": {
+    "@sample/common": "workspace:*",
+    "@sample/storage": "workspace:*",
+    "@sample/monitoring": "workspace:*",
+    "pdf-lib": "^1.17.0",
+    "pdfjs-dist": "^4.8.0",
+    "pdf-parse": "^1.1.0",
+    "winston": "^3.17.0"
+  }
+}

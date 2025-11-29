@@ -1,0 +1,11 @@
+{
+  "name": "@sample/queue",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "dependencies": {
+    "@sample/common": "workspace:*",
+    "bullmq": "^5.40.0",
+    "redis": "^4.7.0"
+  }
+}

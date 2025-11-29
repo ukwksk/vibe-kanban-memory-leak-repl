@@ -1,0 +1,13 @@
+{
+  "name": "@sample/sms",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "dependencies": {
+    "@sample/common": "workspace:*",
+    "@sample/monitoring": "workspace:*",
+    "twilio": "^5.4.0",
+    "messagebird": "^4.0.1",
+    "winston": "^3.17.0"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "@sample/analytics",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "dependencies": {
+    "@sample/common": "workspace:*",
+    "@sample/database": "workspace:*",
+    "@sample/monitoring": "workspace:*",
+    "posthog-node": "^4.0.0",
+    "@segment/analytics-node": "^2.1.0",
+    "mixpanel": "^0.18.0",
+    "winston": "^3.17.0",
+    "dotenv": "^16.4.0",
+    "axios": "^1.7.0",
+    "ioredis": "^5.4.0"
+  }
+}

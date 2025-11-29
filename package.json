@@ -1,0 +1,28 @@
+{
+  "name": "acme-platform",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Full-stack SaaS platform monorepo",
+  "scripts": {
+    "dev": "pnpm -r run dev",
+    "build": "pnpm -r run build",
+    "test": "vitest run",
+    "lint": "eslint packages",
+    "format": "prettier --check ."
+  },
+  "packageManager": "pnpm@10.20.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/node": "^22.0.0",
+    "eslint": "^9.39.1",
+    "eslint-config-prettier": "^10.1.8",
+    "prettier": "^3.7.1",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.48.0",
+    "vitest": "^3.2.0"
+  }
+}

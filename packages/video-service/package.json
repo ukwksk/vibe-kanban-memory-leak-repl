@@ -1,0 +1,14 @@
+{
+  "name": "@sample/video-service",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "dependencies": {
+    "@sample/common": "workspace:*",
+    "@sample/storage": "workspace:*",
+    "@sample/monitoring": "workspace:*",
+    "fluent-ffmpeg": "^2.1.3",
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "winston": "^3.17.0"
+  }
+}

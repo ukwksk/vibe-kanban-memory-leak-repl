@@ -1,0 +1,15 @@
+{
+  "name": "@sample/image-service",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "dependencies": {
+    "@sample/common": "workspace:*",
+    "@sample/storage": "workspace:*",
+    "@sample/monitoring": "workspace:*",
+    "sharp": "^0.33.0",
+    "jimp": "^1.6.0",
+    "image-size": "^1.2.0",
+    "winston": "^3.17.0"
+  }
+}

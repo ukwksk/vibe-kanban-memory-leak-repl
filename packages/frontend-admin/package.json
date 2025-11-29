@@ -1,0 +1,22 @@
+{
+  "name": "@sample/frontend-admin",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@sample/common": "workspace:*",
+    "next": "^15.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "@tanstack/react-query": "^5.60.0",
+    "tailwindcss": "^3.4.0",
+    "@radix-ui/react-dialog": "^1.1.0",
+    "@radix-ui/react-dropdown-menu": "^2.1.0",
+    "axios": "^1.7.0",
+    "zustand": "^5.0.0",
+    "react-hook-form": "^7.54.0",
+    "@hookform/resolvers": "^3.10.0",
+    "framer-motion": "^11.12.0",
+    "recharts": "^2.15.0",
+    "@tanstack/react-table": "^8.20.0"
+  }
+}
